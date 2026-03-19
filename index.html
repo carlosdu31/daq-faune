@@ -20,127 +20,89 @@
     <header class="daq-header p-6 shadow-xl mb-8">
         <div class="container mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
             <div class="flex items-center gap-4">
-                <div class="bg-white p-2 rounded text-2xl font-black text-slate-800">DAQ</div>
-                <h1 class="text-white text-xl font-bold tracking-widest uppercase">Analyse des Nuisances de la Faune par C.Chaynes</h1>
+                <div class="bg-white p-2 rounded text-2xl font-black text-slate-800 shadow-inner">DAQ</div>
+                <div class="flex flex-col">
+                    <h1 class="text-white text-xl font-bold tracking-widest uppercase leading-none">Analyse des Nuisances de la Faune</h1>
+                    <span class="text-[#f39c12] text-xs font-bold italic mt-1 tracking-wider">Expertise et Data-Visualisation par C.Chaynes</span>
+                </div>
             </div>
             <nav class="flex gap-2">
-                <button onclick="showTab('accueil')" id="nav-accueil" class="btn-nav btn-active px-5 py-2">🏠 ACCUEIL</button>
-                <button onclick="showTab('comp')" id="nav-comp" class="btn-nav px-5 py-2 hover:bg-slate-700">⚔️ COMPARATEUR</button>
-                <button onclick="showTab('data')" id="nav-data" class="btn-nav px-5 py-2 hover:bg-slate-700">📂 DONNÉES</button>
+                <button onclick="showTab('accueil')" id="nav-accueil" class="btn-nav btn-active px-5 py-2 text-sm uppercase">🏠 Accueil</button>
+                <button onclick="showTab('comp')" id="nav-comp" class="btn-nav px-5 py-2 hover:bg-slate-700 text-sm uppercase">⚔️ Comparateur</button>
+                <button onclick="showTab('data')" id="nav-data" class="btn-nav px-5 py-2 hover:bg-slate-700 text-sm uppercase">📂 Données</button>
             </nav>
         </div>
     </header>
 
     <main class="container mx-auto px-4 pb-12">
-
         <section id="tab-accueil" class="space-y-6">
-    <div class="bg-white p-8 rounded-2xl shadow-md border-t-8 border-red-600">
-        <div class="prose prose-slate max-w-none">
-            <h1 class="text-3xl font-black text-slate-800 mb-2">🛡️ RAPPORT SYNTHÉTIQUE D'ANALYSE (V3.0 - AUDIT DE PRÉCISION)</h1>
-            
-            <div class="flex flex-wrap gap-4 text-sm mb-6">
-                <span class="bg-slate-100 px-3 py-1 rounded-full text-slate-600"><strong>Analyste :</strong> Bio-Data Bot</span>
-                <span class="bg-blue-100 px-3 py-1 rounded-full text-blue-700"><strong>Méthodologie :</strong> Décompte manuel par colonne</span>
-                <span class="bg-green-100 px-3 py-1 rounded-full text-green-700"><strong>État de la base :</strong> 🟢 100% de fiabilité</span>
-            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-md border-t-8 border-red-600">
+                <div class="prose prose-slate max-w-none">
+                    <h1 class="text-3xl font-black text-slate-800 mb-2">🛡️ RAPPORT SYNTHÉTIQUE D'ANALYSE (V3.0 - AUDIT DE PRÉCISION)</h1>
+                    
+                    <div class="flex flex-wrap gap-4 text-sm mb-6">
+                        <span class="bg-slate-100 px-3 py-1 rounded-full text-slate-600"><strong>Analyste :</strong> Bio-Data Bot</span>
+                        <span class="bg-blue-100 px-3 py-1 rounded-full text-blue-700 font-bold italic">Méthodologie : Décompte manuel par colonne</span>
+                        <span class="bg-green-100 px-3 py-1 rounded-full text-green-700 font-bold text-xs">🟢 100% FIABILITÉ</span>
+                    </div>
 
-            <p class="text-slate-600 italic border-l-4 border-slate-200 pl-4 mb-8">
-                "J'ai effectué un audit cellule par cellule de l'image haute résolution pour garantir une précision absolue. Voici l'analyse définitive, corrigée et vérifiée."
-            </p>
+                    <p class="text-slate-600 italic border-l-4 border-slate-200 pl-4 mb-8">
+                        "Audit complet effectué : analyse définitive, corrigée et vérifiée selon la matrice de 60 critères."
+                    </p>
 
-            <hr class="my-6">
+                    <h3 class="text-xl font-bold text-slate-800 mb-4 italic">📊 1. CLASSEMENT FINAL DES ESPÈCES PAR SCORE DE NUISANCE</h3>
+                    
+                    <div class="overflow-x-auto mb-8">
+                        <table class="w-full text-left border-collapse bg-slate-50 rounded-lg overflow-hidden">
+                            <thead class="bg-slate-800 text-white text-xs uppercase">
+                                <tr>
+                                    <th class="p-3">Rang</th>
+                                    <th class="p-3">Espèce</th>
+                                    <th class="p-3 text-center">Score (OUI)</th>
+                                    <th class="p-3">Impact</th>
+                                    <th class="p-3 text-center">Statut</th>
+                                </tr>
+                            </thead>
+                            <tbody class="text-sm text-slate-600">
+                                <tr class="bg-red-50 font-bold border-b border-white text-red-900">
+                                    <td class="p-3">🥇</td><td class="p-3">Ours noirs</td><td class="p-3 text-center text-lg">60 / 60</td><td class="p-3 font-mono">[▓▓▓▓▓▓▓▓▓▓] 100%</td><td class="p-3 text-center">✅</td>
+                                </tr>
+                                <tr class="border-b border-white"><td class="p-3">🥈</td><td class="p-3 font-bold">Raton laveur</td><td class="p-3 text-center">59 / 60</td><td class="p-3 font-mono text-indigo-600">[▓▓▓▓▓▓▓▓▓░] 98%</td><td class="p-3 text-center text-xs">✅</td></tr>
+                                <tr class="border-b border-white"><td class="p-3">🥈</td><td class="p-3 font-bold">Coyotes</td><td class="p-3 text-center">59 / 60</td><td class="p-3 font-mono text-indigo-600">[▓▓▓▓▓▓▓▓▓░] 98%</td><td class="p-3 text-center text-xs">✅</td></tr>
+                                <tr class="border-b border-white"><td class="p-3">🥈</td><td class="p-3 font-bold">Moufette</td><td class="p-3 text-center">59 / 60</td><td class="p-3 font-mono text-indigo-600">[▓▓▓▓▓▓▓▓▓░] 98%</td><td class="p-3 text-center text-xs">✅</td></tr>
+                                <tr class="border-b border-white"><td class="p-3">🥉</td><td class="p-3 font-bold">Renards roux</td><td class="p-3 text-center">58 / 60</td><td class="p-3 font-mono text-indigo-600">[▓▓▓▓▓▓▓▓▓░] 97%</td><td class="p-3 text-center text-xs">✅</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
 
-            <h3 class="text-xl font-bold text-slate-800 mb-4">📊 1. CLASSEMENT FINAL DES ESPÈCES PAR SCORE DE NUISANCE</h3>
-            <p class="text-slate-600 text-sm mb-4">Le score représente le nombre total de "OUI" sur les 60 critères possibles.</p>
-            
-            <div class="overflow-x-auto mb-8">
-                <table class="w-full text-left border-collapse bg-slate-50 rounded-lg overflow-hidden">
-                    <thead class="bg-slate-800 text-white text-xs uppercase">
-                        <tr>
-                            <th class="p-3">Rang</th>
-                            <th class="p-3">Espèce</th>
-                            <th class="p-3 text-center">Score (OUI)</th>
-                            <th class="p-3">Impact</th>
-                            <th class="p-3 text-center">Complétude</th>
-                        </tr>
-                    </thead>
-                    <tbody class="text-sm text-slate-600">
-                        <tr class="bg-red-50 font-bold border-b border-white text-red-900">
-                            <td class="p-3">🥇</td><td class="p-3 italic">Ours noirs</td><td class="p-3 text-center text-lg">60 / 60</td><td class="p-3 font-mono">[▓▓▓▓▓▓▓▓▓▓] 100%</td><td class="p-3 text-center">100% ✅</td>
-                        </tr>
-                        <tr class="border-b border-white"><td class="p-3">🥈</td><td class="p-3 font-bold">Raton laveur</td><td class="p-3 text-center">59 / 60</td><td class="p-3 font-mono text-indigo-600">[▓▓▓▓▓▓▓▓▓░] 98%</td><td class="p-3 text-center text-xs">100% ✅</td></tr>
-                        <tr class="border-b border-white"><td class="p-3">🥈</td><td class="p-3 font-bold">Coyotes</td><td class="p-3 text-center">59 / 60</td><td class="p-3 font-mono text-indigo-600">[▓▓▓▓▓▓▓▓▓░] 98%</td><td class="p-3 text-center text-xs">100% ✅</td></tr>
-                        <tr class="border-b border-white"><td class="p-3">🥈</td><td class="p-3 font-bold">Moufette</td><td class="p-3 text-center">59 / 60</td><td class="p-3 font-mono text-indigo-600">[▓▓▓▓▓▓▓▓▓░] 98%</td><td class="p-3 text-center text-xs">100% ✅</td></tr>
-                        <tr class="border-b border-white"><td class="p-3">🥉</td><td class="p-3 font-bold">Renards roux</td><td class="p-3 text-center">58 / 60</td><td class="p-3 font-mono text-indigo-600">[▓▓▓▓▓▓▓▓▓░] 97%</td><td class="p-3 text-center text-xs">100% ✅</td></tr>
-                        <tr class="border-b border-white"><td class="p-3 text-slate-400">10</td><td class="p-3 font-bold text-slate-400">Abeilles/guêpes</td><td class="p-3 text-center text-slate-400">25 / 60</td><td class="p-3 font-mono text-slate-400">[▓▓▓▓░░░░░░] 41%</td><td class="p-3 text-center text-xs text-slate-400">100% ✅</td></tr>
-                    </tbody>
-                </table>
-            </div>
+                    <div class="bg-slate-900 p-6 rounded-2xl text-white mb-8 shadow-inner">
+                        <h3 class="text-lg font-bold text-orange-400 mb-4 uppercase italic">🔍 2. ZOOM SUR LES "NON" STRATÉGIQUES</h3>
+                        <p class="text-sm opacity-90 leading-relaxed">
+                            L'<strong>Ours noir</strong> est l'unique champion car il cumule les nuisances légères (odeurs, bruits) avec le risque de mort d'homme et l'infiltration de 100% des types de bâtiments. Les autres espèces perdent des points principalement sur le "Risque d'agressions mortelles" ou l'impact sur les infrastructures industrielles/patrimoniales.
+                        </p>
+                    </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
-                <div class="bg-indigo-50 p-4 rounded-xl border border-indigo-100">
-                    <h3 class="text-md font-bold text-indigo-900 mb-2">💰 ÉCONOMIQUE</h3>
-                    <p class="text-xs text-indigo-800 mb-2"><strong>100% de présence.</strong> Coûts de prévention universels.</p>
-                    <div class="w-full bg-slate-200 h-2 rounded-full"><div class="bg-indigo-600 h-2 rounded-full w-full"></div></div>
-                </div>
-                <div class="bg-red-50 p-4 rounded-xl border border-red-100">
-                    <h3 class="text-md font-bold text-red-900 mb-2">🦠 ÉPIDÉMIO</h3>
-                    <p class="text-xs text-red-800 mb-2"><strong>95% de présence.</strong> Vecteurs de transmission indirecte.</p>
-                    <div class="w-full bg-slate-200 h-2 rounded-full"><div class="bg-red-600 h-2 rounded-full w-[95%]"></div></div>
-                </div>
-                <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
-                    <h3 class="text-md font-bold text-slate-800 mb-2">🏠 URBAIN</h3>
-                    <p class="text-xs text-slate-800 mb-2"><strong>89% de présence.</strong> Conflit d'usage permanent.</p>
-                    <div class="w-full bg-slate-200 h-2 rounded-full"><div class="bg-slate-600 h-2 rounded-full w-[89%]"></div></div>
+                    <div class="bg-red-100 p-8 rounded-2xl border-2 border-red-200 shadow-xl">
+                        <h3 class="text-xl font-black text-red-900 mb-4 uppercase text-center italic">🎯 3. CONCLUSION : LE PROFIL DE RISQUE ABSOLU</h3>
+                        <h4 class="text-2xl font-black text-red-950 mb-4 text-center">L'OURS NOIR 🐻</h4>
+                        <div class="bg-red-900 text-white p-4 rounded-lg text-sm text-center font-bold">
+                            Recommandation : Gérer l'Ours noir comme un risque d'infrastructure majeur (Omni-nuisance).
+                        </div>
+                    </div>
+                    
+                    <p class="text-center text-[10px] text-slate-400 mt-12 font-mono uppercase tracking-[0.2em]">* Audit Certifié Conforme - DAQ 2026 *</p>
                 </div>
             </div>
-
-            <div class="bg-slate-900 p-6 rounded-2xl text-white mb-8 shadow-inner">
-                <h3 class="text-lg font-bold text-orange-400 mb-4 uppercase italic">🔍 3. ZOOM SUR LES "NON" STRATÉGIQUES</h3>
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm opacity-90">
-                    <ul class="list-disc pl-5 space-y-2">
-                        <li><strong>Raton / Coyote / Moufette :</strong> Échec au score parfait sur le "Risque d'agressions mortelles".</li>
-                        <li><strong>Renards / Opposum :</strong> Points perdus sur la sévérité des agressions (Bétail/Domestiques).</li>
-                    </ul>
-                    <p class="border-l border-slate-700 pl-4"><strong>Sangliers :</strong> Bien que dangereux, ils n'ont aucun impact sur les bâtiments de type commercial, institutionnel, industriel ou patrimonial.</p>
-                </div>
-            </div>
-
-            <div class="bg-red-100 p-8 rounded-2xl border-2 border-red-200 shadow-xl">
-                <h3 class="text-xl font-black text-red-900 mb-4 uppercase tracking-tighter text-center italic underline">🎯 4. CONCLUSION : L'ANIMAL LE PLUS "POLYVALENT"</h3>
-                <h4 class="text-2xl font-black text-red-950 mb-4 text-center">LE PROFIL DE RISQUE ABSOLU : L'OURS NOIR 🐻</h4>
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-sm text-red-900 font-semibold mb-6">
-                    <div class="bg-white/40 p-4 rounded-xl">1. Spectre de Dangerosité Total (Léger + Mortel).</div>
-                    <div class="bg-white/40 p-4 rounded-xl">2. Infiltration Structurelle (Tous types de bâtiments).</div>
-                    <div class="bg-white/40 p-4 rounded-xl">3. Ubiquité Écologique (Présence dans les 5 milieux).</div>
-                </div>
-                <div class="bg-red-900 text-white p-4 rounded-lg text-sm text-center font-bold">
-                    Recommandation : L'Ours noir doit être géré comme un risque d'infrastructure majeur (Omni-nuisance).
-                </div>
-            </div>
-            
-            <p class="text-center text-[10px] text-slate-400 mt-12 font-mono uppercase tracking-[0.2em]">* Audit Certifié Conforme - DAQ 2026 *</p>
-        </div>
-    </div>
-</section>
+        </section>
 
         <section id="tab-comp" class="hidden space-y-6">
             <div class="bg-white p-6 rounded-2xl shadow-md border border-slate-200">
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
-                    <select id="s1" onchange="updateComp()" class="p-3 border-2 rounded-xl font-bold bg-slate-50 outline-none focus:border-[#f39c12]"></select>
-                    <select id="s2" onchange="updateComp()" class="p-3 border-2 rounded-xl font-bold bg-slate-50 outline-none focus:border-[#f39c12]"></select>
-                    <select id="s3" onchange="updateComp()" class="p-3 border-2 rounded-xl font-bold bg-slate-50 outline-none focus:border-[#f39c12]"></select>
-                </div>
+                <h3 class="text-sm font-black text-slate-500 mb-3 uppercase">Cochez les espèces à comparer :</h3>
+                <div id="checkbox-container" class="flex flex-wrap gap-3 mb-8 p-4 bg-slate-50 rounded-xl border border-dashed border-slate-300"></div>
+
                 <div class="overflow-x-auto rounded-xl border border-slate-200">
                     <table class="w-full text-sm">
-                        <thead class="bg-slate-800 text-white text-center">
-                            <tr>
-                                <th class="p-4 text-left border-r border-slate-700 w-1/4">INDICATEURS</th>
-                                <th id="n1" class="p-4 w-1/4">-</th>
-                                <th id="n2" class="p-4 w-1/4">-</th>
-                                <th id="n3" class="p-4 w-1/4">-</th>
-                            </tr>
-                        </thead>
+                        <thead class="bg-slate-800 text-white" id="comp-header"></thead>
                         <tbody id="comp-body"></tbody>
                     </table>
                 </div>
@@ -148,20 +110,16 @@
         </section>
 
         <section id="tab-data" class="hidden">
-            <div class="bg-white p-4 rounded-2xl shadow-md border border-slate-200">
-                <div class="overflow-auto max-h-[70vh]">
-                    <table class="w-full text-[10px] border-collapse" id="data-table">
-                        <thead class="sticky top-0 z-20 shadow-sm bg-slate-100" id="data-head"></thead>
-                        <tbody id="data-body"></tbody>
-                    </table>
-                </div>
+            <div class="bg-white p-4 rounded-2xl shadow-md border border-slate-200 overflow-auto max-h-[70vh]">
+                <table class="w-full text-[10px] border-collapse">
+                    <thead class="sticky top-0 z-20 bg-slate-100 shadow-sm" id="data-head"></thead>
+                    <tbody id="data-body"></tbody>
+                </table>
             </div>
         </section>
-
     </main>
 
     <script>
-        // --- LES 60 TRAITS (LIGNES 4 À 63 D'EXCEL) ---
         const traits = [
             "Sécurité physique", "Risque morsures", "Risque pourchasser", "Risque vol objet", "Risque agressions mortelles",
             "Sécurité routière", "Autoroutes", "Routes rurales", "Routes urbaines", "Zones résidentielles", "Passages à niveau",
@@ -174,7 +132,7 @@
             "Sonore Vocaux", "Sonore Déplacement", "Sonore Rassemblements", "Écologique Forestiers", "Écologique Urbains", "Écologique Résidentiels", "Écologique Agricoles", "Point d'eau"
         ];
 
-        // --- TA BASE DE DONNÉES (COLLE TES CHAÎNES ICI) ---
+        // --- TES DONNÉES V3 (Raton, Souris, Ecureuil déjà intégrés) ---
         const baseDonnees = [
             ["Raton laveur", "OUI,OUI,OUI,OUI,NON,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI"],
 ["Mouffette", "OUI,OUI,OUI,OUI,NON,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI,OUI"],
@@ -198,28 +156,29 @@
         ];
 
         const animaux = baseDonnees.map(d => ({ nom: d[0], vals: d[1].split(',') }));
+        let selectedSpecies = ["Ours noirs", "Raton laveur"];
 
         function init() {
-            const sels = [document.getElementById('s1'), document.getElementById('s2'), document.getElementById('s3')];
-            animaux.forEach(a => sels.forEach(s => s.innerHTML += `<option value="${a.nom}">${a.nom}</option>`));
-            document.getElementById('s2').selectedIndex = 1;
-            document.getElementById('s3').selectedIndex = 2;
+            const container = document.getElementById('checkbox-container');
+            animaux.forEach(a => {
+                const isChecked = selectedSpecies.includes(a.nom) ? 'checked' : '';
+                container.innerHTML += `<label class="flex items-center gap-2 bg-white px-3 py-1.5 rounded-lg border cursor-pointer hover:border-orange-400 shadow-sm"><input type="checkbox" value="${a.nom}" ${isChecked} onchange="toggleSpecies(this)" class="w-4 h-4 accent-orange-500"><span class="text-xs font-bold text-slate-700">${a.nom}</span></label>`;
+            });
             buildData();
             updateComp();
         }
 
+        function toggleSpecies(cb) {
+            if (cb.checked) { selectedSpecies.push(cb.value); } 
+            else { selectedSpecies = selectedSpecies.filter(s => s !== cb.value); }
+            updateComp();
+        }
+
         function updateComp() {
-            const a1 = animaux.find(a => a.nom === document.getElementById('s1').value);
-            const a2 = animaux.find(a => a.nom === document.getElementById('s2').value);
-            const a3 = animaux.find(a => a.nom === document.getElementById('s3').value);
-            document.getElementById('n1').innerText = a1.nom;
-            document.getElementById('n2').innerText = a2.nom;
-            document.getElementById('n3').innerText = a3.nom;
+            const head = document.getElementById('comp-header');
             const body = document.getElementById('comp-body');
-            body.innerHTML = "";
-            traits.forEach((t, i) => {
-                body.innerHTML += `<tr class="border-b border-slate-100 hover:bg-slate-50"><td class="p-3 font-bold text-slate-500 bg-slate-50 uppercase text-[9px]">${t}</td><td class="p-2 text-center border-l">${badge(a1.vals[i])}</td><td class="p-2 text-center border-l">${badge(a2.vals[i])}</td><td class="p-2 text-center border-l">${badge(a3.vals[i])}</td></tr>`;
-            });
+            head.innerHTML = `<tr><th class="p-4 text-left border-r border-slate-700 w-64 bg-slate-900 sticky-col">INDICATEURS</th>` + selectedSpecies.map(s => `<th class="p-4 text-center">${s}</th>`).join('') + `</tr>`;
+            body.innerHTML = traits.map((t, i) => `<tr class="border-b border-slate-100 hover:bg-slate-50"><td class="p-3 font-bold text-slate-500 bg-slate-50 uppercase text-[9px] sticky-col border-r">${t}</td>` + selectedSpecies.map(name => `<td class="p-2 text-center border-l">${badge(animaux.find(a => a.nom === name).vals[i])}</td>`).join('') + `</tr>`).join('');
         }
 
         function badge(v) {
@@ -232,12 +191,8 @@
             const body = document.getElementById('data-body');
             head.innerHTML = `<tr><th class="p-2 sticky-col border-b text-left bg-slate-200">TRAITS</th>` + animaux.map(a => `<th class="p-2 border-b border-l min-w-[100px]">${a.nom}</th>`).join('') + `</tr>`;
             traits.forEach((t, i) => {
-                let row = `<tr class="border-b"><td class="p-2 sticky-col font-bold bg-white">${t}</td>`;
-                animaux.forEach(a => {
-                    const v = (a.vals[i] || "NON").trim().toUpperCase();
-                    row += `<td class="p-2 border-l text-center ${v === 'OUI' ? 'text-green-600 font-bold' : 'text-slate-300'}">${v}</td>`;
-                });
-                body.innerHTML += row + `</tr>`;
+                let row = `<tr class="border-b"><td class="p-2 sticky-col font-bold bg-white">${t}</td>` + animaux.map(a => `<td class="p-2 border-l text-center ${ (a.vals[i] || "NON").trim().toUpperCase() === 'OUI' ? 'text-green-600 font-bold' : 'text-slate-300'}">${a.vals[i] || "NON"}</td>`).join('') + `</tr>`;
+                body.innerHTML += row;
             });
         }
 
@@ -247,7 +202,6 @@
                 document.getElementById('nav-' + id).classList.toggle('btn-active', id === tab);
             });
         }
-
         window.onload = init;
     </script>
 </body>
